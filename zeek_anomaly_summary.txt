@@ -1,0 +1,18 @@
+Skill: Detecting Network Anomalies with Zeek
+
+Zeek Version: 8.0.9
+Capture File: packet_capture.pcap
+
+Detected Anomalies:
+active_connection_reuse - 2
+bad_UDP_checksum - 1
+bad_TCP_checksum - 1
+
+DNS Anomaly Detection:
+No long or suspicious DNS queries were detected.
+
+Unusual Port Detection:
+No unusual destination ports were detected.
+
+Result:
+Zeek successfully analyzed the packet capture for network anomalies. Protocol anomalies were identified in weird.log, while no suspicious DNS queries or unusual destination ports were detected.

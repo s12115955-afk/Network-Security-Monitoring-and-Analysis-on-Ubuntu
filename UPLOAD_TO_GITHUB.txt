@@ -1,0 +1,16 @@
+GitHub upload steps
+
+1. Sign in to GitHub.com.
+2. Click + and choose New repository.
+3. Repository name:
+   Network-Security-Monitoring-and-Analysis-on-Ubuntu
+4. Choose Public so the instructor can open the link.
+5. Click Create repository.
+6. Choose Add file > Upload files.
+7. Drag all files and folders from this project package into the upload area.
+8. Click Commit changes.
+9. Copy the repository URL from the browser address bar.
+10. Paste that repository URL into the Google Form field named Project Files URL Link on Github.com.
+
+Recommended final repository URL format:
+https://github.com/YOUR-USERNAME/Network-Security-Monitoring-and-Analysis-on-Ubuntu

@@ -1,0 +1,22 @@
+Skill: Detecting Network Scanning with IDS Signatures
+
+IDS: Suricata 7.0.3
+Monitoring Interface: enp0s8
+Home Network: 192.168.56.0/24
+Scanner IP: 192.168.56.103
+Target IP: 192.168.56.101
+
+Detection Rule:
+Possible TCP SYN Scan Detected
+
+Rule SID:
+1000001
+
+Scan Type:
+TCP SYN Scan
+
+Scanning Tool:
+Nmap
+
+Result:
+Suricata successfully monitored the Host-Only network interface and detected the Nmap TCP SYN scan against the Metasploitable2 target. Multiple alerts were generated and recorded in fast.log.

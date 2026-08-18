@@ -1,0 +1,19 @@
+Skill: Performing Network Packet Capture Analysis
+
+Capture File: packet_capture.pcap
+Interface: enp0s3
+Total Packets: 50
+DNS Packets: 15
+HTTPS Packets: 35
+
+DNS Server: 8.8.8.8
+Local IP Address: 10.0.2.15
+
+Protocols Detected:
+DNS
+TCP
+UDP
+HTTPS
+
+Result:
+The packet capture was successfully analyzed using tcpdump. DNS and HTTPS traffic were identified and filtered successfully.

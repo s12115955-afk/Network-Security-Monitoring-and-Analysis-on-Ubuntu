@@ -1,0 +1,25 @@
+Skill: Analyzing Network Packets with Scapy
+
+Capture File: packet_capture.pcap
+Total Packets: 50
+IP Packets: 50
+TCP Packets: 35
+UDP Packets: 15
+ICMP Packets: 0
+DNS Packets: 15
+
+DNS Queries Detected:
+chatgpt.com
+firefox.settings.services.mozilla.com
+incoming.telemetry.mozilla.org
+prod.ingestion-edge.prod.dataservices.mozgcp.net
+www.facebook.com
+
+Top Source IP:
+10.0.2.15
+
+Top Destination IP:
+10.0.2.15
+
+Result:
+The packet capture was successfully analyzed using Scapy. Protocol counts, IP addresses, ports, DNS queries, and source and destination statistics were extracted successfully.

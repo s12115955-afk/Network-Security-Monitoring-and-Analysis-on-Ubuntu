@@ -1,0 +1,30 @@
+Skill: Configuring Suricata for Network Monitoring
+
+IDS: Suricata 7.0.3
+Monitoring Interface: enp0s8
+Log File: /var/log/suricata/eve.json
+
+Source IP:
+192.168.56.103
+
+Target IP:
+192.168.56.101
+
+Event Type Statistics:
+Flow Events: 995
+Alert Events: 982
+Stats Events: 44
+DHCP Events: 1
+
+Protocol Event Statistics:
+TCP Events: 1974
+UDP Events: 4
+
+Detected Signature:
+Possible TCP SYN Scan Detected
+
+Total Alerts:
+982
+
+Result:
+Suricata successfully monitored the Host-Only network and recorded network events in EVE JSON format. Alerts, flows, protocol information, source and destination addresses, and IDS signatures were extracted and analyzed successfully.

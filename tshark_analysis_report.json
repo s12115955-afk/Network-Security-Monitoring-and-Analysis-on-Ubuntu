@@ -1,0 +1,24 @@
+{
+  "skill": "Performing Network Traffic Analysis with TShark",
+  "capture_files": ["capture.pcapng", "dns_capture.pcapng"],
+  "protocol_statistics": {
+    "total_packets": 53,
+    "ipv4_packets": 53,
+    "tcp_packets": 53,
+    "tls_detected": true
+  },
+  "top_talkers": [
+    {"ip": "10.0.2.15", "packets": 53, "bytes": 28985},
+    {"ip": "104.18.32.47", "packets": 30, "bytes": 27198},
+    {"ip": "172.64.148.235", "packets": 23, "bytes": 1787}
+  ],
+  "network_iocs": {
+    "ip_addresses": ["10.0.2.15", "104.18.32.47", "172.64.148.235"],
+    "domains": ["example.com", "wikipedia.org"],
+    "urls": []
+  },
+  "port_analysis": {"most_used_port": 443, "service": "HTTPS"},
+  "suspicious_flow_analysis": {"port_scan_detected": false, "severity": "none"},
+  "dns_analysis": {"long_dns_queries_detected": false, "dns_tunneling_indicator": false},
+  "result": "No obvious suspicious network activity was detected in the analyzed packet captures."
+}

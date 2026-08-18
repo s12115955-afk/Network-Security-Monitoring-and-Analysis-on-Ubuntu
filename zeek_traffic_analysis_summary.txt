@@ -1,0 +1,29 @@
+Skill: Performing Network Traffic Analysis with Zeek
+
+Zeek Version: 8.0.9
+Capture File: packet_capture.pcap
+
+Generated Logs:
+conn.log
+dns.log
+packet_filter.log
+reporter.log
+weird.log
+
+Top Destination IPs:
+8.8.8.8 - 9 connections
+34.54.185.247 - 2 connections
+151.101.65.91 - 2 connections
+172.64.148.235 - 1 connection
+
+Destination Port Statistics:
+53 - 9 connections
+443 - 5 connections
+
+DNS Query Statistics:
+incoming.telemetry.mozilla.org - 2
+firefox.settings.services.mozilla.com - 2
+www.facebook.com - 1
+
+Result:
+Zeek successfully analyzed the packet capture and generated structured network logs. Connection information, destination IP addresses, ports, protocols, and DNS queries were extracted and analyzed successfully.
